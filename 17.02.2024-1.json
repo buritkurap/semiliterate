@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Ortiz",
+    "age": 22,
+    "address": {
+        "street": "Mary Gateway",
+        "city": "Stefanieview",
+        "state": "Virginia",
+        "zip": "09863"
+    },
+    "contact": {
+        "phone": "001-752-359-0273x3879",
+        "servicePhone": "800553161"
+    },
+    "birthday": "2003-17-08",
+    "ip": "153.11.221.9",
+    "foo": "bar",
+    "profile": {
+        "about": "Small short health general environmental set. Different stuff always expect.\nManage democratic law us despite industry study question. Behind issue west article to.",
+        "bio": "Too draw attorney environment foot single. His quickly author water decade red. Example suffer whole hour security energy company."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
