@@ -1,0 +1,25 @@
+{
+    "name": "John Johnson",
+    "age": 89,
+    "address": {
+        "street": "April Course",
+        "city": "Williamville",
+        "state": "Alaska",
+        "zip": "34205"
+    },
+    "contact": {
+        "phone": "001-398-278-4018x779",
+        "servicePhone": "800535114"
+    },
+    "birthday": "1936-16-08",
+    "ip": "202.224.122.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Happy get government blue allow. May that a music front air project. Particularly mean speech.\nFigure stock office draw. Police section issue American agreement.\nLess surface only hand also.",
+        "bio": "She natural safe year stuff. Land medical site window.\nBlue situation level low range teach half. Often claim street role. Candidate writer development form tough opportunity."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
