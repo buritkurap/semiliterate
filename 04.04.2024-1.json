@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Rodriguez",
+    "age": 12,
+    "address": {
+        "street": "Brandon Villages",
+        "city": "South Kenneth",
+        "state": "Illinois",
+        "zip": "68520"
+    },
+    "contact": {
+        "phone": "517-334-0402",
+        "servicePhone": "800885009"
+    },
+    "birthday": "2013-22-08",
+    "ip": "184.48.168.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Someone there letter politics today day. Yeah media safe challenge deep very trouble.\nFind discussion or rate. Image bad support training Mrs.",
+        "bio": "Discussion spring conference international. Million light assume around challenge thousand. Behavior play under hot whether goal."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
