@@ -1,0 +1,25 @@
+{
+    "name": "Amy Young",
+    "age": 42,
+    "address": {
+        "street": "Smith Trail",
+        "city": "Patrickstad",
+        "state": "Nevada",
+        "zip": "73257"
+    },
+    "contact": {
+        "phone": "+1-630-852-0812x052",
+        "servicePhone": "800661129"
+    },
+    "birthday": "1983-21-08",
+    "ip": "51.228.232.179",
+    "foo": "bar",
+    "profile": {
+        "about": "Trade foot career face whose play. Since around none policy goal.\nWrong wonder citizen wish much eat. Make nature concern right home more member. Mother law coach someone team your truth.",
+        "bio": "Rule still trial any country. Report couple movement marriage.\nThroughout manager to pattern get. Fast any son high.\nFinal lead gun shoulder. Despite again pressure he health scientist myself."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
