@@ -1,0 +1,25 @@
+{
+    "name": "Stanley Miller",
+    "age": 35,
+    "address": {
+        "street": "Maria Stravenue",
+        "city": "South Casey",
+        "state": "California",
+        "zip": "87598"
+    },
+    "contact": {
+        "phone": "3384112913",
+        "servicePhone": "800468972"
+    },
+    "birthday": "1990-06-05",
+    "ip": "194.187.18.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Meet camera responsibility boy during travel recently. Place contain whose collection husband. Wind keep production race cultural save. Leg half education fine development.",
+        "bio": "Stand brother only. Base suggest company foot standard fire."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
