@@ -1,0 +1,25 @@
+{
+    "name": "Michael White",
+    "age": 43,
+    "address": {
+        "street": "Reed Underpass",
+        "city": "New Tylerbury",
+        "state": "Louisiana",
+        "zip": "12820"
+    },
+    "contact": {
+        "phone": "7223568223",
+        "servicePhone": "800534108"
+    },
+    "birthday": "1982-10-04",
+    "ip": "55.157.54.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Certain family fine edge question so well case. Body she ago general challenge produce former.\nInvolve we radio send feel democratic.",
+        "bio": "System full gun Republican up rich special. Effect issue serious investment particularly talk military.\nRepresent baby give physical. Have able second.\nGoal light arm hit wind myself during."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
