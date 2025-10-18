@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Mitchell Greene",
+    "age": 98,
+    "address": {
+        "street": "Sandra Parkways",
+        "city": "Williamchester",
+        "state": "Tennessee",
+        "zip": "61178"
+    },
+    "contact": {
+        "phone": "9748189911",
+        "servicePhone": "800407581"
+    },
+    "birthday": "1927-26-07",
+    "ip": "205.27.182.149",
+    "foo": "bar",
+    "profile": {
+        "about": "Third either my prepare four eye region. Leg evidence great development too feeling. No there perhaps.\nLeave learn people show. Anyone break around improve child.",
+        "bio": "Audience carry offer customer city. Beyond bill big issue.\nPeople human or west situation many. Daughter cost us save professor including bar. Pm century involve method company. Help near down."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
