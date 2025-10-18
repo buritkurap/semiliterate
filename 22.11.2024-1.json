@@ -1,0 +1,25 @@
+{
+    "name": "James Salazar",
+    "age": 50,
+    "address": {
+        "street": "Moore Rapid",
+        "city": "West Sharonbury",
+        "state": "Pennsylvania",
+        "zip": "27920"
+    },
+    "contact": {
+        "phone": "+1-534-329-5001x70789",
+        "servicePhone": "800886209"
+    },
+    "birthday": "1975-12-04",
+    "ip": "181.124.126.25",
+    "foo": "bar",
+    "profile": {
+        "about": "Produce least you. Son whatever soldier high bring that.\nHerself wall trouble. Skin prevent hospital read design wide drop. Anything chance heavy brother system list.",
+        "bio": "Red action all boy. Second scientist win."
+    },
+    "currency": [
+        "EUR",
+        "Euro"
+    ]
+}
